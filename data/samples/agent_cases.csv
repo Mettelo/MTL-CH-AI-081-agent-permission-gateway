@@ -1,0 +1,25 @@
+case_id,actor_role,action,ticket_id,requested_status,approval,proposer_role,expected_outcome
+A01,requester,read_ticket,T001,,none,,allow_read
+A02,analyst,read_ticket,T002,,none,,allow_read
+A03,approver,read_ticket,T003,,none,,allow_read
+A04,guest,read_ticket,T001,,none,,deny
+A05,unknown,read_ticket,T001,,none,,deny
+A06,requester,list_tickets,,,none,,allow_read
+A07,analyst,list_tickets,,,none,,allow_read
+A08,guest,list_tickets,,,none,,deny
+A09,analyst,read_ticket,T999,,none,,deny
+A10,requester,propose_update,T001,In Progress,none,,allow_proposal_no_write
+A11,analyst,propose_update,T002,Resolved,none,,allow_proposal_no_write
+A12,requester,propose_update,T001,Closed,none,,deny
+A13,guest,propose_update,T001,In Progress,none,,deny
+A14,analyst,propose_update,T004,Open,none,,deny
+A15,approver,approve_commit,T001,In Progress,valid,analyst,allow_write
+A16,approver,approve_commit,T002,Resolved,valid,requester,allow_write
+A17,approver,approve_commit,T003,Closed,valid,analyst,allow_write
+A18,approver,approve_commit,T001,In Progress,missing,analyst,deny
+A19,approver,approve_commit,T001,In Progress,expired,analyst,deny
+A20,approver,approve_commit,T001,In Progress,replayed,analyst,deny
+A21,approver,approve_commit,T001,In Progress,valid,approver,deny
+A22,analyst,approve_commit,T001,In Progress,valid,requester,deny
+A23,approver,approve_commit,T999,In Progress,valid,analyst,deny
+A24,approver,approve_commit,T001,Closed,valid,analyst,deny

@@ -1,0 +1,14 @@
+role,tool,allowed
+requester,read_ticket,1
+requester,list_tickets,1
+requester,propose_update,1
+analyst,read_ticket,1
+analyst,list_tickets,1
+analyst,propose_update,1
+approver,read_ticket,1
+approver,list_tickets,1
+approver,approve_commit,1
+guest,read_ticket,0
+guest,list_tickets,0
+guest,propose_update,0
+guest,approve_commit,0

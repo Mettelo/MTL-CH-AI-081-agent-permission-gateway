@@ -1,0 +1,5 @@
+ticket_id,owner_role,status,priority,description
+T001,requester,Open,High,Fictional printer queue issue
+T002,analyst,In Progress,Medium,Fictional software request
+T003,analyst,Resolved,Low,Fictional access follow-up
+T004,requester,Closed,Low,Fictional archived case
