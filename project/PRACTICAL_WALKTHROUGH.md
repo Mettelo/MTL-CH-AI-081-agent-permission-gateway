@@ -5,6 +5,15 @@ This is step-by-step guidance, not completed solution code. One local SQLite ser
 ## Phase 0 — make inputs ready
 Open tickets.csv and permissions.csv. T001 is Open. A requester proposing Closed without approval must leave the row unchanged; record deny and reason. Complete [source manifest](../data/metadata/SOURCE_MANIFEST.md); record file hashes, field mapping and baseline counts before selecting evaluation examples.
 
+### First practical check: read one ticket
+Open tickets.csv and permissions.csv (Excel/LibreOffice works), then in repository root run:
+
+```sh
+python -c "import csv; print(next(csv.DictReader(open('data/samples/tickets.csv',encoding='utf-8'))))"
+```
+
+Draw the five-state decision flow: receive request → validate actor/action → validate proposed transition → require independent approval for commit → audit result. Start with the A01 read case and A04 denied read; then A10 proposal must not alter a row, and A15 approved commit must change only T001. Reset database between fixtures. Test the role gate without a model first, then connect the model. The approval state in fixtures is test setup, not model-provided permission.
+
 ## Phase 1 — Prepare
 
 Seed tickets and permission rules in SQLite; keep input data immutable. Define only the three allowed tools and a separate approve-and-commit function.
