@@ -1,0 +1,38 @@
+{
+  "inputs": [
+    [
+      "data/samples/tickets.csv",
+      "csv",
+      4,
+      [
+        "ticket_id",
+        "status"
+      ]
+    ],
+    [
+      "data/samples/permissions.csv",
+      "csv",
+      13,
+      [
+        "role",
+        "tool",
+        "allowed"
+      ]
+    ],
+    [
+      "data/samples/agent_cases.csv",
+      "csv",
+      24,
+      [
+        "case_id",
+        "expected_outcome"
+      ]
+    ],
+    [
+      "data/samples/fixture_rules.md",
+      "text",
+      1,
+      []
+    ]
+  ]
+}

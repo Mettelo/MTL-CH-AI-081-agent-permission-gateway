@@ -14,6 +14,7 @@ Can the service desk pilot a bounded agent without granting it unrestricted writ
 One local SQLite service desk; read_ticket, list_tickets and propose_update tools; only an authorised approver can commit a status transition through a separate gate. No external integrations, shell execution, real credentials or internet-facing deployment.
 
 ## Start here
+- **[Participant checklist — follow in order](project/PARTICIPANT_CHECKLIST.md)**: input validation, work sequence, evidence contract and success gate. 
 - [Data download and access guide](data/DOWNLOAD_GUIDE.md) — exact files, direct and alternative routes, local paths, rights and data readiness checks.
 - [Getting started](project/GETTING_STARTED.md) — prerequisites, setup and first checkpoint.
 
@@ -48,7 +49,7 @@ Follow [practical walkthrough](project/PRACTICAL_WALKTHROUGH.md) and [requiremen
 | D3 | outputs/audit_log.jsonl; outputs/case_results.csv | Case ID, actor, tool, arguments, approval decision, before/after state and expected/actual decision. |
 | D4 | reports/decision.md; reports/demo.md | Control results, pass rate, failure modes and a five-minute reproducible demo. |
 
-See [detailed handover requirements](project/DELIVERABLES.md). An editable application, code or workbook and actual test evidence are required; screenshots alone do not qualify.
+See [detailed handover requirements](project/DELIVERABLES.md) and [exact output fields and blank schemas](templates/OUTPUT_CONTRACT.md). An editable application, code or workbook and actual test evidence are required; screenshots alone do not qualify.
 
 ## Success criteria
 | ID | Acceptance evidence |
